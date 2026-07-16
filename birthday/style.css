@@ -1,0 +1,39 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    font-family:Arial, sans-serif;
+    color:white;
+
+    background:linear-gradient(
+        135deg,
+        #4facfe,
+        #1e3a8a,
+        #0f172a
+    );
+}
+
+.box{
+    width:80%;
+    max-width:700px;
+}
+
+h1{
+    font-size:40px;
+}
+
+p{
+    font-size:20px;
+}
+
+button{
+    margin-top:20px;
+    padding:15px 30px;
+    border:none;
+    border-radius:30px;
+    font-size:20px;
+    cursor:pointer;
+}
